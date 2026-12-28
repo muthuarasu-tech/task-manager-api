@@ -1,0 +1,1 @@
+{"description":"A small Node.js REST API for managing tasks","license":"MIT","main":"server.js","name":"task-manager-api","scripts":{"start":"node server.js","test":"node --test"},"version":"1.0.0"}
